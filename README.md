@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Anmol Gupta 👋
+**AI Engineer & Full Stack Developer** based in Dehradun, India, working with clients in India, USA and UAE.
 
-<!--
-**akshaidev69/akshaidev69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌐 Web developer and website development (Laravel, Vue, React)
+- 🤖 AI engineer: AI agents, chatbots, automation
+- 🧩 Custom software developer and CRM developer (including travel agency CRM)
+- 📱 Mobile app developer: iOS and Android (Flutter)
+- 📈 Digital marketing: SEO, Google/Meta ads, GEO/AEO
 
-Here are some ideas to get you started:
+**Portfolio:** [iamanmolgupta.com](https://iamanmolgupta.com/) · **LinkedIn:** [linkedin.com/in/anmolguptadev](https://www.linkedin.com/in/anmolguptadev) · **Email:** anmolg2270@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+
